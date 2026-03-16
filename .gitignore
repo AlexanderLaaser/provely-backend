@@ -1,2 +1,35 @@
+# Environment & secrets
+.env
 *.env
-tasks
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# uv / pip
+uv.lock.bak
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Linter cache
+.ruff_cache/
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Local dev artifacts
+payload.json
+tasks/
