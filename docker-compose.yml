@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:18.2
+    environment:
+      POSTGRES_DB: provely
+      POSTGRES_USER: provely
+      POSTGRES_PASSWORD: provely
+    ports: ["5433:5432"]
+
+  keycloak:
+    image: keycloak/keycloak:26.5
+    command: start-dev
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+    ports: ["8080:8080"]
+
+volumes:
+  postgres_data:
